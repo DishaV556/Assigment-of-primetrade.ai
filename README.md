@@ -24,7 +24,7 @@ The primary objective of this project is to:
 
 ### 1. Historical Trader Data
 Contains detailed records of Hyperliquid traders, including:
-
+Note-the dataset is very larger so cannot be added so the link is here https://drive.google.com/file/d/1IAfLZwu6rJzyWKgBToqwSmmVYU6VbjVs/view?usp=sharing
 - Account
 - Coin
 - Execution Price
